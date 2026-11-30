@@ -5,7 +5,7 @@
 pytest==9.2.0
 pytest-cov==7.1.0
 black==26.10.1
-httpx==0.28.1
+httpx==0.29.0
 pytest-testdox==3.1.0
 mock==5.2.0
 pre-commit==4.7.0
