@@ -1,1 +1,1 @@
-  minituff/nautical-backup:2.25.23
+  minituff/nautical-backup:2.25.24
