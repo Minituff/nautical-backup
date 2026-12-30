@@ -11,9 +11,7 @@ For a full list of configuration options, see the [Variables](./arguments.md) an
 ## Docker CLI Example
 
 ```bash
-------8<------ "docker-run-example.sh"
+------8<------ "docker-run-example-no-tooltips.sh"
 ```
-
-------8<------ "docker-example-tooltips.md"
 
 <br>
