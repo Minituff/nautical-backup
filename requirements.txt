@@ -1,7 +1,7 @@
 fastapi==0.165.0
 pydantic==2.14.4
 uvicorn==0.58.0
-croniter==7.0.0
+croniter==8.0.1
 pytz==2026.6
 docker==7.2.0
 pydantic-settings==2.16.4
